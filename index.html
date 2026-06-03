@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahabat Toba 99 — Kue Khas Sulawesi Utara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-brand">
+                <div class="nav-logo">ST</div>
+                <div class="nav-brand-text">
+                    <span class="nav-brand-name">Sahabat Toba 99</span>
+                    <span class="nav-brand-tagline">Kue Khas Sulawesi Utara</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#produk">Menu</a></li>
+                <li><a href="#cara-pesan">Cara Pesan</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#kontak" class="nav-cta">Pesan via WA</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge"><span class="hero-badge-dot"></span> Resep Turun-Temurun</div>
+                <h1 class="hero-title">Kue Tradisional <em>Khas</em> Sulawesi Utara</h1>
+                <p class="hero-desc">Nikmati kelezatan Biapong, Panada, dan aneka kue tradisional lainnya. Dibuat dengan bahan pilihan dan resep warisan keluarga, langsung dari dapur kami ke meja Anda.</p>
+                <div class="hero-actions">
+                    <a href="#produk" class="btn-primary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                        Lihat Menu
+                    </a>
+                    <a href="#cara-pesan" class="btn-secondary">Cara Pesan <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+    <div class="hero-image-container">
+        <div class="hero-image-main">
+            <!-- Ganti src dengan path gambar Anda -->
+            <img src="GambarTokoRr.png" alt="Kue Tradisional Sulawesi Utara" class="hero-img">
+        </div>
+    </div>
+</div>
+
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="trust-inner">
+            <div class="trust-item"><div class="trust-icon">🌿</div> Bahan Alami Pilihan</div>
+            <div class="trust-item"><div class="trust-icon">📦</div> Pengemasan Aman</div>
+            <div class="trust-item"><div class="trust-icon">🚀</div> Kirim Cepat</div>
+        </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="products-section" id="produk">
+        <div class="section-header">
+            <div class="section-label">Menu Kue Kami</div>
+            <h2 class="section-title">Pilihan Kue Terbaik</h2>
+            <p class="section-subtitle">Setiap kue dibuat fresh setiap hari dengan resep turun-temurun khas Sulawesi Utara</p>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+            <button class="filter-tab active" data-filter="semua">Semua</button>
+            <button class="filter-tab" data-filter="biapong">Biapong</button>
+            <button class="filter-tab" data-filter="panada">Panada</button>
+            <button class="filter-tab" data-filter="kue-basah">Kue Basah</button>
+            <button class="filter-tab" data-filter="gorengan">Gorengan</button>
+            <button class="filter-tab" data-filter="terlaris">Terlaris</button>
+            <button class="filter-tab" data-filter="baru">Baru</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+    <!-- === BIAPONG === -->
+
+    <div class="product-card" data-category="biapong terlaris">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="biapong-goreng.jpg" alt="Biapong Goreng">
+            </div>
+            <span class="product-badge terlaris">Terlaris</span>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Biapong</div>
+            <h3 class="product-name">Biapong Goreng</h3>
+            <p class="product-desc">Biapong goreng dengan kulit renyah dan isian lembut khas Sulawesi Utara</p>
+            <div class="product-footer"><div class="product-price">Rp 5.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="biapong">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="biapong-kacang.jpg" alt="Biapong Kacang">
+            </div>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Biapong</div>
+            <h3 class="product-name">Biapong Kacang</h3>
+            <p class="product-desc">Roti manis isi kacang hijau yang legit dan lembut, cocok untuk camilan sore</p>
+            <div class="product-footer"><div class="product-price">Rp 4.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="biapong baru">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="biapong-unti.jpg" alt="Biapong Unti">
+            </div>
+            <span class="product-badge baru">Baru</span>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Biapong</div>
+            <h3 class="product-name">Biapong Unti</h3>
+            <p class="product-desc">Roti isi unti kelapa parut manis gurih, khas rasa tradisional Sulawesi Utara</p>
+            <div class="product-footer"><div class="product-price">Rp 4.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <!-- === PANADA === -->
+
+    <div class="product-card" data-category="panada terlaris">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="panada-roti.jpg" alt="Panada Roti">
+            </div>
+            <span class="product-badge terlaris">Terlaris</span>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Panada</div>
+            <h3 class="product-name">Panada Roti</h3>
+            <p class="product-desc">Roti goreng isi daging berbumbu khas Manado dengan kulit roti renyah dan gurih</p>
+            <div class="product-footer"><div class="product-price">Rp 5.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="panada baru">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="panada-ubi.jpg" alt="Panada Ubi">
+            </div>
+            <span class="product-badge baru">Baru</span>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Panada</div>
+            <h3 class="product-name">Panada Ubi</h3>
+            <p class="product-desc">Roti goreng dengan isian ubi ungu manis, perpaduan kulit gurih dan isian legit</p>
+            <div class="product-footer"><div class="product-price">Rp 5.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <!-- === KUE BASAH === -->
+
+    <div class="product-card" data-category="kue-basah terlaris">
+        <div class="product-image">
+            <div class="product-image-bg has-image">
+                <img src="lalampa.jpg" alt="Lalampa">
+            </div>
+            <span class="product-badge terlaris">Terlaris</span>
+        </div>
+        <div class="product-info">
+            <div class="product-category">Kue Basah</div>
+            <h3 class="product-name">Lalampa</h3>
+            <p class="product-desc">Lontong isi ikan tuna berbumbu yang dibakar dengan daun pisang, aroma khas menggugah selera</p>
+            <div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div>
+        </div>
+    </div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="susen.jpg" alt="Susen"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Susen</h3><p class="product-desc">Kue tradisional berbahan tepung beras dengan tekstur lembut dan rasa manis gurih</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="betawi.jpg" alt="Betawi"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Betawi</h3><p class="product-desc">Kue berlapis legit dengan tekstur kenyal dan rasa manis dari gula merah asli</p><div class="product-footer"><div class="product-price">Rp 4.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah terlaris">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="nasi-jaha.jpg" alt="Nasi Jaha"></div><span class="product-badge terlaris">Terlaris</span></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Nasi Jaha</h3><p class="product-desc">Ketan isi daging yang dimasak dalam bambu dengan santan dan rempah khas Minahasa</p><div class="product-footer"><div class="product-price">Rp 5.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="binyolos.jpg" alt="Binyolos"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Binyolos</h3><p class="product-desc">Kue kelapa parut berbentuk bulat dengan rasa manis legit dan tekstur kenyal khas</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="bubur.jpg" alt="Bubur"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Bubur</h3><p class="product-desc">Bubur manis tradisional dengan campuran santan, gula merah, dan bahan pilihan</p><div class="product-footer"><div class="product-price">Rp 4.000 <span>/porsi</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah baru">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="sakura.jpg" alt="Sakura"></div><span class="product-badge baru">Baru</span></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Sakura</h3><p class="product-desc">Kue kukus lembut berwarna cerah dengan rasa manis dan aroma pandan harum</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="kolombeng.jpg" alt="Kolombeng"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Kolombeng</h3><p class="product-desc">Kue tradisional berbahan tepung dan kelapa dengan tekstur lembut dan rasa gurih manis</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="cucur.jpg" alt="Cucur"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Cucur</h3><p class="product-desc">Kue goreng dari tepung beras dan gula merah dengan tekstur renyah di luar, lembut di dalam</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="lumpur.jpg" alt="Lumpur"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Lumpur</h3><p class="product-desc">Kue lumpur legit berbahan kentang dan santan dengan topping kismis di atasnya</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="nogosari.jpg" alt="Nogosari"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Nogosari</h3><p class="product-desc">Kue pisang kukus dibalut tepung beras legit dengan aroma pisang yang harum</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="makao.jpg" alt="Makao"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Makao</h3><p class="product-desc">Kue berbahan sagu dengan tekstur kenyal dan rasa manis, khas kue tradisional Sulawesi</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah terlaris">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="balapis.jpg" alt="Balapis"></div><span class="product-badge terlaris">Terlaris</span></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Balapis</h3><p class="product-desc">Kue lapis legit berlapis-lapis dengan rasa manis pandan dan tekstur kenyal lembut</p><div class="product-footer"><div class="product-price">Rp 5.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="brot-gula.jpg" alt="Brot Gula"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Brot Gula</h3><p class="product-desc">Roti mini isi gula merah cair yang manis legit, cocok dinikmati sebagai camilan</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="tolu.jpg" alt="Tolu"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Tolu</h3><p class="product-desc">Kue kelapa tradisional dengan parutan kelapa dan gula merah, rasa gurih manis alami</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="panekuk.jpg" alt="Panekuk"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Panekuk</h3><p class="product-desc">Pancake tradisional berbahan kelapa parut dan gula merah dengan tekstur empuk</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="gabin.jpg" alt="Gabin"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Gabin</h3><p class="product-desc">Biskuit gabin isi vla susu dan tape, kue klasik yang selalu dirindukan</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="lemet.jpg" alt="Lemet"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Lemet</h3><p class="product-desc">Kue singkong parut isi pisang yang dibungkus daun pisang dan dikukus hingga matang</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="wajik.jpg" alt="Wajik"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Wajik</h3><p class="product-desc">Ketan legit berbentuk belah ketupat dengan rasa manis gula merah dan aroma pandan</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah terlaris">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="onde-gulmer.jpg" alt="Onde Gulmer"></div><span class="product-badge terlaris">Terlaris</span></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Onde Gulmer</h3><p class="product-desc">Bola-bola ketan goreng isi gula merah yang lumer saat digigit, renyah di luar lembut di dalam</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="kue-basah">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="kacipo.jpg" alt="Kacipo"></div></div>
+        <div class="product-info"><div class="product-category">Kue Basah</div><h3 class="product-name">Kacipo</h3><p class="product-desc">Kue kacang tradisional berbentuk unik dengan rasa gurih dan renyah khas kue kacang</p><div class="product-footer"><div class="product-price">Rp 3.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <!-- === GORENGAN === -->
+
+    <div class="product-card" data-category="gorengan">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="jalang-kote.jpg" alt="Jalangkote"></div></div>
+        <div class="product-info"><div class="product-category">Gorengan</div><h3 class="product-name">Jalangkote</h3><p class="product-desc">Pastel khas Sulawesi dengan kulit tipis renyah dan isian sayuran berbumbu gurih</p><div class="product-footer"><div class="product-price">Rp 4.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="gorengan terlaris">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="donut.jpg" alt="Donut"></div><span class="product-badge terlaris">Terlaris</span></div>
+        <div class="product-info"><div class="product-category">Gorengan</div><h3 class="product-name">Donut</h3><p class="product-desc">Donut empuk dengan berbagai topping manis, favorit semua kalangan usia</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="gorengan">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="risol-mayo.jpg" alt="Mayo"></div></div>
+        <div class="product-info"><div class="product-category">Gorengan</div><h3 class="product-name">Mayo</h3><p class="product-desc">Roti goreng isi mayo dan daging ayam dengan kulit tepung renyah dan isian creamy</p><div class="product-footer"><div class="product-price">Rp 4.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="gorengan baru">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="risol-sayur.jpg" alt="Risol Sayur"></div><span class="product-badge baru">Baru</span></div>
+        <div class="product-info"><div class="product-category">Gorengan</div><h3 class="product-name">Risol Sayur</h3><p class="product-desc">Risol renyah dengan isian sayuran segar berbumbu, cocok untuk camilan atau lauk</p><div class="product-footer"><div class="product-price">Rp 4.000 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+    <div class="product-card" data-category="gorengan">
+        <div class="product-image"><div class="product-image-bg has-image"><img src="donat-gula.jpg" alt="Donut Gula"></div></div>
+        <div class="product-info"><div class="product-category">Gorengan</div><h3 class="product-name">Donut Gula</h3><p class="product-desc">Donut empuk berbalut gula halus manis, sederhana namun selalu jadi favorit</p><div class="product-footer"><div class="product-price">Rp 3.500 <span>/pcs</span></div><button class="btn-wa"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan</button></div></div></div>
+
+</div>
+
+    </section>
+
+    <!-- CARA PESAN -->
+    <section class="how-to-section" id="cara-pesan">
+        <div class="how-to-inner">
+            <div class="section-header"><div class="section-label">Mudah & Cepat</div><h2 class="section-title">Cara Pesan</h2><p class="section-subtitle">Pesan kue favorit Anda hanya dalam 3 langkah sederhana via WhatsApp</p></div>
+            <div class="steps-grid">
+                <div class="step-card"><div class="step-number">1</div><div class="step-icon">📋</div><h3 class="step-title">Pilih Kue</h3><p class="step-desc">Jelajahi menu kami dan pilih kue yang Anda inginkan beserta jumlahnya</p></div>
+                <div class="step-card"><div class="step-number">2</div><div class="step-icon">💬</div><h3 class="step-title">Chat WhatsApp</h3><p class="step-desc">Klik tombol "Pesan via WA" untuk langsung terhubung ke WhatsApp kami</p></div>
+                <div class="step-card"><div class="step-number">3</div><div class="step-icon">📦</div><h3 class="step-title">Terima Pesanan</h3><p class="step-desc">Konfirmasi pesanan, lakukan pembayaran, dan kue segar segera dikirim ke Anda</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="testimoni-section" id="testimoni">
+        <div class="section-header"><div class="section-label">Apa Kata Mereka</div><h2 class="section-title">Testimoni Pelanggan</h2><p class="section-subtitle">Kepuasan pelanggan adalah prioritas utama kami</p></div>
+        <div class="testimoni-grid">
+            <div class="testimoni-card"><div class="testimoni-stars">★★★★★</div><p class="testimoni-text">"dpe daging biapong sdap skali! dpe isi banyak dengan dpe adonan roti lembut. tmo bli ulang nanti!"</p><div class="testimoni-author"><div class="testimoni-avatar">👩</div><div><div class="testimoni-name">Merry Sondakh.</div><div class="testimoni-loc">Manado</div></div></div></div>
+            <div class="testimoni-card"><div class="testimoni-stars">★★★★★</div><p class="testimoni-text">"Panada ikan joss! dpe spicy pas, kulit renyah. Sma deng da makang panada dari pasar tradisional langsung."</p><div class="testimoni-author"><div class="testimoni-avatar">👨</div><div><div class="testimoni-name">Ricky Tansil.</div><div class="testimoni-loc">Tomohon</div></div></div></div>
+            <div class="testimoni-card"><div class="testimoni-stars">★★★★★</div><p class="testimoni-text">"dpe Pengiriman cepat dengan packing-nya rapi. Kue sampai dalam kondisi yang bagus, selalu memuaskan. Mantap memang langganan."</p><div class="testimoni-author"><div class="testimoni-avatar">👩</div><div><div class="testimoni-name">Lenny Mokodompit.</div><div class="testimoni-loc">Kotamobagu</div></div></div></div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="kontak">
+        <div class="cta-inner">
+            <h2 class="cta-title">Pesan Sekarang Juga!</h2>
+            <p class="cta-desc">Hubungi kami via WhatsApp untuk pemesanan. Melayani pengiriman ke seluruh Provinsi dengan Minimal order 1 lusin untuk area luar kota.</p>
+            <a href="https://wa.me/6287776598660" class="btn-cta" target="_blank"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.634-1.472A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.13 0-4.11-.66-5.74-1.787l-.41-.25-2.75.874.878-2.69-.27-.428A9.78 9.78 0 012.182 12c0-5.42 4.398-9.818 9.818-9.818S21.818 6.58 21.818 12s-4.398 9.818-9.818 9.818z"/></svg> Pesan via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div><div class="footer-brand-name">Sahabat Toba 99</div><p class="footer-brand-desc">UMKM kue khas Sulawesi Utara. Menghadirkan cita rasa tradisional dengan bahan pilihan dan resep turun-temurun sejak dulu.</p><div class="footer-social"></div></div>
+            <div><div class="footer-col-title">Menu</div><ul class="footer-links"><li><a href="#">Biapong</a></li><li><a href="#">Panada</a></li><li><a href="#">Kue Basah</a></li><li><a href="#">Gorengan</a></li></ul></div>
+            <div><div class="footer-col-title">Informasi</div><ul class="footer-links"><li><a href="#">Tentang Kami</a></li></div>
+            <div><div class="footer-col-title">Kontak</div><ul class="footer-links"><li><a href="https://wa.me/6287776598660">WhatsApp</a></li></div>
+        </div>
+        <div class="footer-bottom"><div class="footer-copy">&copy; 2024 <span>Sahabat Toba 99</span>. All rights reserved.</div><div class="footer-copy">Made with creativity from <span>Sulawesi Utara</span></div></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
